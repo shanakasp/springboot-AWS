@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-S3UploadApplication<s3upload>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.s3upload.S3UploadApplication",
+            "projectName": "s3upload",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
